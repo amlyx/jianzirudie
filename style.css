@@ -403,3 +403,6 @@ textarea{max-width:100%;width:100%;font:16px/1.55 var(--ui);padding:12px;border:
  .pad{min-height:160px}
  @media(max-width:760px){.front{gap:12px}.intro h1{font-size:15vw}.framed{width:min(100%,48vh)}.result .framed{max-width:42vh}.writer{padding:14px 0}.writefoot{margin:12px 0}}
 }
+#modal .photoLayer button{flex:none;height:46px;padding-inline:32px}
+#modal .photoLayer{background:#141714f7;padding:max(12px,env(safe-area-inset-top)) 0 max(16px,env(safe-area-inset-bottom))}
+#modal .photoLayer img{max-height:min(82svh,calc(100vh - 120px));min-height:0}
